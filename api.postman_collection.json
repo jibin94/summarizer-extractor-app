@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "36ecf67d-113d-4ecc-be31-9bc75ba95ec8",
+		"name": "summarizer-extractor-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "32214923",
+		"_collection_link": "https://solar-crater-707840.postman.co/workspace/My-Workspace~b4c54938-3e05-481b-8714-f6123b42ce38/collection/32214923-36ecf67d-113d-4ecc-be31-9bc75ba95ec8?action=share&source=collection_link&creator=32214923"
+	},
+	"item": [
+		{
+			"name": "summarize",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"text\": \"Meeting on 26 Aug 2025: John (PM), Sarah (Dev), Raj (QA) decided to use Flask for API development. Deadline set for 30 Sep. Budget approved $50K. Next meeting scheduled for 2 Sep.\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:5000/summarize"
+			},
+			"response": []
+		},
+		{
+			"name": "extract",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"text\": \"Project Kickoff held on 26 Aug 2025. Attendees: John (PM), Sarah (Dev), Raj (QA). Decisions: Use Flask for API. Deadline 30 Sep.\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:5000/extract"
+			},
+			"response": []
+		}
+	]
+}
